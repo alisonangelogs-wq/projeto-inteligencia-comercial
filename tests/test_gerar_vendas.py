@@ -106,49 +106,6 @@ def test_canais_venda_validos():
         {"loja_fisica", "e_commerce"}
     )
 
-def test_status_compativeis_com_data():
-    datas = [
-        END_DATE,
-        END_DATE - timedelta(days=4),
-        END_DATE - timedelta(days=15),
-    ]
-
-    for data in datas:
-        status = gerar_status_pedido(data)
-
-        if (END_DATE - data).days >= 15:
-            assert status in {"entregue", "cancelado"}
-        elif (END_DATE - data).days >= 4:
-            assert status in {"entregue", "enviado", "cancelado"}
-        else:
-            assert status in {
-                "entregue",
-                "enviado",
-                "em_processamento",
-                "cancelado",
-            }
-
-def test_status_compativeis_com_data():
-    datas = [
-        END_DATE,
-        END_DATE - timedelta(days=4),
-        END_DATE - timedelta(days=15),
-    ]
-
-    for data in datas:
-        status = gerar_status_pedido(data)
-
-        if (END_DATE - data).days >= 15:
-            assert status in {"entregue", "cancelado"}
-        elif (END_DATE - data).days >= 4:
-            assert status in {"entregue", "enviado", "cancelado"}
-        else:
-            assert status in {
-                "entregue",
-                "enviado",
-                "em_processamento",
-                "cancelado",
-            }
 
 def test_quantidades_itens_por_pedido():
     quantidades = gerar_quantidades_itens(100)

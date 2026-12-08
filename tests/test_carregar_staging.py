@@ -64,7 +64,7 @@ def test_carregar_staging_confere_quantidades(mock_engine):
 
     carregar_staging()
 
-    # Uma execução de TRUNCATE e quatro consultas por tabela:
+    # Uma execução de TRUNCATE e três consultas por tabela:
     # INSERT, COUNT origem e COUNT destino.
     assert conexao.execute.call_count == 1 + len(TABELAS) * 3
 
