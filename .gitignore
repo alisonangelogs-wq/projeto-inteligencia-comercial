@@ -39,3 +39,10 @@ desktop.ini
 
 # Arquivos de backup
 *~
+
+# Testes e cobertura
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
