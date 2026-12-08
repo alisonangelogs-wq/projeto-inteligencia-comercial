@@ -1,0 +1,81 @@
+﻿produto_id,sku,nome_produto,categoria,custo_unitario,preco_referencia,ativo
+1,CH-00001,Notebook Intermediário 001,Notebooks,2107.06,3229.44,True
+2,CH-00002,Nobreak 002,Acessórios,138.45,217.16,True
+3,CH-00003,Adaptador USB 003,Acessórios,125.93,225.42,True
+4,CH-00004,Monitor Full HD 27 004,Monitores,654.21,1152.04,True
+5,CH-00005,Multifuncional 005,Impressoras,1426.48,2246.55,True
+6,CH-00006,Suporte para Monitor 006,Acessórios,295.8,371.18,True
+7,CH-00007,Desktop Gamer 007,Computadores,1452.5,2471.5,True
+8,CH-00008,Multifuncional 008,Impressoras,994.0,1600.8,True
+9,CH-00009,Notebook Gamer 009,Notebooks,5168.16,7856.28,True
+10,CH-00010,Hub USB 010,Acessórios,527.24,897.66,True
+11,CH-00011,Suporte para Monitor 011,Acessórios,58.83,104.55,True
+12,CH-00012,Desktop Corporativo 012,Computadores,1493.87,2518.35,True
+13,CH-00013,HD Externo 1TB 013,Armazenamento,402.15,615.02,True
+14,CH-00014,Multifuncional 014,Impressoras,1726.64,2492.05,True
+15,CH-00015,Monitor LED 21 015,Monitores,953.01,1640.5,True
+16,CH-00016,Multifuncional 016,Impressoras,1506.94,1989.3,True
+17,CH-00017,Notebook Profissional 017,Notebooks,1937.28,2902.78,True
+18,CH-00018,Desktop Gamer 018,Computadores,1352.3,1815.25,True
+19,CH-00019,Headset USB 019,Periféricos,331.36,438.47,True
+20,CH-00020,Notebook Básico 020,Notebooks,4845.55,7684.27,True
+21,CH-00021,Multifuncional 021,Impressoras,899.95,1490.71,True
+22,CH-00022,Placa de Vídeo 022,Componentes,1514.93,2177.78,True
+23,CH-00023,Monitor LED 21 023,Monitores,1021.62,1498.15,True
+24,CH-00024,SSD 240GB 024,Armazenamento,701.56,891.15,True
+25,CH-00025,SSD 1TB 025,Armazenamento,196.04,318.75,True
+26,CH-00026,Teclado USB 026,Periféricos,51.17,75.12,True
+27,CH-00027,SSD 240GB 027,Armazenamento,646.46,931.73,True
+28,CH-00028,Hub USB 028,Acessórios,93.16,137.34,True
+29,CH-00029,Notebook Intermediário 029,Notebooks,3040.0,3869.86,True
+30,CH-00030,Placa-Mãe 030,Componentes,2167.49,2706.63,True
+31,CH-00031,Mini PC 031,Computadores,3743.95,5042.38,True
+32,CH-00032,Suporte para Monitor 032,Acessórios,649.84,895.76,True
+33,CH-00033,Notebook Gamer 033,Notebooks,5286.23,7867.57,True
+34,CH-00034,Monitor LED 24 034,Monitores,540.74,843.22,True
+35,CH-00035,Mini PC 035,Computadores,3121.5,4403.43,True
+36,CH-00036,Teclado USB 036,Periféricos,49.79,69.11,True
+37,CH-00037,Impressora Jato de Tinta 037,Impressoras,328.48,588.17,True
+38,CH-00038,Desktop Gamer 038,Computadores,1310.24,2133.03,True
+39,CH-00039,Mini PC 039,Computadores,2839.03,4081.45,True
+40,CH-00040,Processador 040,Componentes,1040.18,1689.67,True
+41,CH-00041,Impressora Laser 041,Impressoras,1266.19,2105.37,True
+42,CH-00042,Teclado USB 042,Periféricos,200.27,310.18,True
+43,CH-00043,Notebook Gamer 043,Notebooks,3840.5,5142.26,True
+44,CH-00044,Notebook Básico 044,Notebooks,1927.66,2581.86,True
+45,CH-00045,Teclado USB 045,Periféricos,85.36,141.95,True
+46,CH-00046,Placa-Mãe 046,Componentes,328.12,547.28,True
+47,CH-00047,Monitor UltraWide 047,Monitores,709.09,887.16,True
+48,CH-00048,Monitor UltraWide 048,Monitores,1456.02,1864.04,True
+49,CH-00049,Monitor LED 21 049,Monitores,441.49,538.53,True
+50,CH-00050,Desktop Corporativo 050,Computadores,5084.18,6354.28,True
+51,CH-00051,Desktop Corporativo 051,Computadores,1758.43,2581.66,True
+52,CH-00052,SSD 480GB 052,Armazenamento,664.82,837.66,True
+53,CH-00053,Monitor LED 24 053,Monitores,908.41,1113.2,True
+54,CH-00054,Placa de Vídeo 054,Componentes,1986.86,2607.48,True
+55,CH-00055,SSD 1TB 055,Armazenamento,380.87,471.1,True
+56,CH-00056,Nobreak 056,Acessórios,411.66,604.14,True
+57,CH-00057,Monitor LED 24 057,Monitores,786.59,969.24,True
+58,CH-00058,Monitor LED 21 058,Monitores,994.58,1758.96,True
+59,CH-00059,Webcam HD 059,Periféricos,192.07,246.17,True
+60,CH-00060,Notebook Intermediário 060,Notebooks,1757.87,2558.34,True
+61,CH-00061,Memória RAM 16GB 061,Componentes,204.34,359.53,True
+62,CH-00062,Mouse Óptico 062,Periféricos,165.31,205.55,True
+63,CH-00063,Processador 063,Componentes,586.24,825.08,True
+64,CH-00064,Teclado USB 064,Periféricos,149.92,211.88,True
+65,CH-00065,Mini PC 065,Computadores,2039.24,3286.94,True
+66,CH-00066,Placa de Vídeo 066,Componentes,529.01,805.36,True
+67,CH-00067,SSD 1TB 067,Armazenamento,400.02,499.5,True
+68,CH-00068,Adaptador USB 068,Acessórios,23.79,33.15,True
+69,CH-00069,Multifuncional 069,Impressoras,1419.89,2492.0,True
+70,CH-00070,Mouse Óptico 070,Periféricos,144.92,247.41,True
+71,CH-00071,Impressora Laser 071,Impressoras,1776.2,2255.77,True
+72,CH-00072,SSD 1TB 072,Armazenamento,238.28,356.54,True
+73,CH-00073,Processador 073,Componentes,1446.95,2023.27,True
+74,CH-00074,Processador 074,Componentes,154.51,200.5,True
+75,CH-00075,Notebook Profissional 075,Notebooks,4664.24,8070.06,True
+76,CH-00076,Mouse Óptico 076,Periféricos,117.29,148.43,True
+77,CH-00077,Nobreak 077,Acessórios,100.81,161.02,True
+78,CH-00078,SSD 480GB 078,Armazenamento,432.93,715.62,True
+79,CH-00079,SSD 1TB 079,Armazenamento,333.3,539.49,True
+80,CH-00080,Impressora Jato de Tinta 080,Impressoras,424.67,639.21,True

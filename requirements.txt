@@ -1,0 +1,6 @@
+Faker==37.8.0
+pandas==2.3.3
+SQLAlchemy==2.0.44
+psycopg[binary]==3.2.12
+python-dotenv==1.1.1
+pytest==8.4.2
