@@ -70,8 +70,20 @@ Fórmula:
 
 Receita bruta - Descontos - Devoluções.
 
-As devoluções serão calculadas com base no valor líquido
-original dos itens devolvidos.
+O valor devolvido considera o valor líquido original
+do item, distribuído proporcionalmente entre as unidades
+vendidas.
+
+Fórmula utilizada:
+
+Valor devolvido =
+((Valor bruto do item - Desconto total do item)
+ / Quantidade vendida)
+ × Quantidade devolvida.
+
+Dessa forma, cada unidade devolvida incorpora
+proporcionalmente o desconto concedido na venda original.
+
 
 ## 5. Regras de custos e rentabilidade
 
