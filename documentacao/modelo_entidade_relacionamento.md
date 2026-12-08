@@ -1,4 +1,3 @@
-
 # Modelo Entidade-Relacionamento — Comercial Horizonte
 
 ## 1. Objetivo
@@ -128,8 +127,8 @@ serão preservadas para análises temporais específicas.
 
 O modelo operacional alimenta a camada staging por meio de carga completa.
 Após as validações de qualidade, os dados são carregados no Data Warehouse,
-organizado em dimensões e tabela fato para consultas analíticas e integração
-com o Power BI.
+organizado em dimensões e tabela fato para consultas analíticas e possível
+consumo por ferramentas de BI, como o Power BI.
 
 ## 7. Modelo dimensional — Data Warehouse
 
@@ -150,6 +149,7 @@ erDiagram
         varchar cidade
         char estado
         varchar regiao
+        date data_cadastro
     }
 
     DIM_PRODUTOS {
@@ -160,16 +160,25 @@ erDiagram
         varchar categoria
         numeric preco_referencia
         numeric custo_unitario_atual
+        boolean ativo
     }
 
     DIM_TEMPO {
         integer tempo_sk PK
         date data UK
         smallint ano
+        smallint semestre
         smallint trimestre
         smallint mes
+        varchar nome_mes
         char ano_mes
+        smallint semana_ano
+        smallint dia
+        smallint dia_semana
+        varchar nome_dia_semana
+        boolean fim_de_semana
     }
+
     FATO_VENDAS {
         bigint venda_sk PK
         bigint item_id UK
@@ -179,6 +188,11 @@ erDiagram
         integer tempo_sk FK
         integer quantidade_vendida
         integer quantidade_devolvida
+        integer quantidade_liquida
+        numeric valor_unitario
+        numeric valor_bruto
+        numeric valor_desconto
+        numeric valor_devolvido
         numeric faturamento_liquido
         numeric cmv
         numeric lucro_bruto
